@@ -31,7 +31,8 @@
   font-display: swap;
 }
 
-:root {
+:root,
+[data-theme="fun"] {
   /* type */
   --font-body: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, sans-serif;
   --font-heading: "Chakra Petch", "Segoe UI", roboto, sans-serif;
