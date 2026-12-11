@@ -20,6 +20,14 @@ body {
      every real child (header, grid, maze, navbar) sits at z-index: 1+. */
   isolation: isolate;
   background-color: var(--page-bg);
+  /* WS24-157: very low-opacity duotone wash. Layered over the solid
+     --page-bg (not replacing it) so the text/background contrast is
+     effectively unchanged; 6% tint per accent. */
+  background-image: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 6%, transparent),
+    color-mix(in srgb, var(--accent-2) 6%, transparent)
+  );
   color: var(--ink);
 }
 
